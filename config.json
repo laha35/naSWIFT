@@ -1,0 +1,5 @@
+{
+  "folder": "./nas",
+  "folder_name": "MyNAS",
+  "port": 8080
+}
