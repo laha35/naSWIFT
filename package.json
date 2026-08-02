@@ -1,18 +1,18 @@
 {
   "name": "naswift",
   "version": "1.0.0",
-  "description": "LAHA",
+  "description": "Lightweight WebDAV file server with Basic Auth",
   "license": "AGPL-3.0-or-later",
   "author": "",
   "type": "module",
   "main": "app.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node app.js",
+    "add-user": "node -e \"import('./hash.js').then(m => m.addUser(process.argv[2], process.argv[3]))\""
   },
   "dependencies": {
     "bcrypt": "^6.0.0",
     "express": "^5.2.1",
-    "ssh2": "^1.17.0",
     "webdav": "^5.8.0",
     "webdav-server": "^2.6.2"
   }
